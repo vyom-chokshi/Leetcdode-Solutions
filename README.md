@@ -117,6 +117,7 @@ My accepted LeetCode solutions .
 | [0041-first-missing-positive](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0047-permutations-ii) |
+| [0054-spiral-matrix](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -461,6 +462,7 @@ My accepted LeetCode solutions .
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0054-spiral-matrix) |
 | [0844-backspace-string-compare](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0844-backspace-string-compare) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
@@ -471,6 +473,7 @@ My accepted LeetCode solutions .
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0200-number-of-islands) |
