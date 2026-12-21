@@ -110,6 +110,7 @@ My accepted LeetCode solutions .
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0031-next-permutation) |
@@ -222,6 +223,7 @@ My accepted LeetCode solutions .
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0031-next-permutation) |
@@ -311,6 +313,7 @@ My accepted LeetCode solutions .
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0011-container-with-most-water) |
 | [1386-cinema-seat-allocation](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
