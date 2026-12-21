@@ -121,6 +121,7 @@ My accepted LeetCode solutions .
 | [0047-permutations-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -209,6 +210,7 @@ My accepted LeetCode solutions .
 | ------- |
 | [0016-3sum-closest](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -229,6 +231,7 @@ My accepted LeetCode solutions .
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0142-linked-list-cycle-ii) |
@@ -548,4 +551,12 @@ My accepted LeetCode solutions .
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vyom-chokshi/Leetcdode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
